@@ -1,0 +1,232 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\RuomRa\\RuomRaCoffe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.api\\data\\migrations\\20250714161321_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|solutionrelative:ruomracoffe.api\\data\\migrations\\20250714161321_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB63ECB9-A594-4F66-8672-CB1F6FD91C43}|RuomRaCoffe.Shared\\RuomRaCoffe.Shared.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.shared\\constants\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB63ECB9-A594-4F66-8672-CB1F6FD91C43}|RuomRaCoffe.Shared\\RuomRaCoffe.Shared.csproj|solutionrelative:ruomracoffe.shared\\constants\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|solutionrelative:ruomracoffe.api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.api\\ruomracoffe.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|solutionrelative:ruomracoffe.api\\ruomracoffe.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB63ECB9-A594-4F66-8672-CB1F6FD91C43}|RuomRaCoffe.Shared\\RuomRaCoffe.Shared.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.shared\\dtos\\apiresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB63ECB9-A594-4F66-8672-CB1F6FD91C43}|RuomRaCoffe.Shared\\RuomRaCoffe.Shared.csproj|solutionrelative:ruomracoffe.shared\\dtos\\apiresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB63ECB9-A594-4F66-8672-CB1F6FD91C43}|RuomRaCoffe.Shared\\RuomRaCoffe.Shared.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.shared\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB63ECB9-A594-4F66-8672-CB1F6FD91C43}|RuomRaCoffe.Shared\\RuomRaCoffe.Shared.csproj|solutionrelative:ruomracoffe.shared\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.api\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|solutionrelative:ruomracoffe.api\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.api\\data\\migrations\\datacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|solutionrelative:ruomracoffe.api\\data\\migrations\\datacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.api\\data\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|solutionrelative:ruomracoffe.api\\data\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB63ECB9-A594-4F66-8672-CB1F6FD91C43}|RuomRaCoffe.Shared\\RuomRaCoffe.Shared.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB63ECB9-A594-4F66-8672-CB1F6FD91C43}|RuomRaCoffe.Shared\\RuomRaCoffe.Shared.csproj|solutionrelative:ruomracoffe.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|solutionrelative:ruomracoffe.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|solutionrelative:ruomracoffe.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|c:\\ruomra\\ruomracoffe\\ruomracoffe.api\\data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDB76E20-C9B3-491B-A786-8A48DDFC0F7F}|RuomRaCoffe.API\\RuomRaCoffe.API.csproj|solutionrelative:ruomracoffe.api\\data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.Shared\\Constants\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "RuomRaCoffe.Shared\\Constants\\OrderStatus.cs",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.Shared\\Constants\\OrderStatus.cs",
+              "RelativeToolTip": "RuomRaCoffe.Shared\\Constants\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T14:58:12.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.Shared\\Class1.cs",
+              "RelativeDocumentMoniker": "RuomRaCoffe.Shared\\Class1.cs",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.Shared\\Class1.cs",
+              "RelativeToolTip": "RuomRaCoffe.Shared\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T14:54:04.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "RuomRaCoffe.API\\Services\\ProductService.cs",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Services\\ProductService.cs",
+              "RelativeToolTip": "RuomRaCoffe.API\\Services\\ProductService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowD4AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T14:50:23.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Data\\Migrations\\DataContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "RuomRaCoffe.API\\Data\\Migrations\\DataContextModelSnapshot.cs",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Data\\Migrations\\DataContextModelSnapshot.cs",
+              "RelativeToolTip": "RuomRaCoffe.API\\Data\\Migrations\\DataContextModelSnapshot.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T16:13:59.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RuomRaCoffe.API.csproj",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\RuomRaCoffe.API.csproj",
+              "RelativeDocumentMoniker": "RuomRaCoffe.API\\RuomRaCoffe.API.csproj",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\RuomRaCoffe.API.csproj",
+              "RelativeToolTip": "RuomRaCoffe.API\\RuomRaCoffe.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-03T09:20:49.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250714161321_Initial.cs",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Data\\Migrations\\20250714161321_Initial.cs",
+              "RelativeDocumentMoniker": "RuomRaCoffe.API\\Data\\Migrations\\20250714161321_Initial.cs",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Data\\Migrations\\20250714161321_Initial.cs",
+              "RelativeToolTip": "RuomRaCoffe.API\\Data\\Migrations\\20250714161321_Initial.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T16:13:21.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Data\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "RuomRaCoffe.API\\Data\\Entities\\Product.cs",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Data\\Entities\\Product.cs",
+              "RelativeToolTip": "RuomRaCoffe.API\\Data\\Entities\\Product.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T15:00:41.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.Shared\\Dtos\\ProductDto.cs",
+              "RelativeDocumentMoniker": "RuomRaCoffe.Shared\\Dtos\\ProductDto.cs",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.Shared\\Dtos\\ProductDto.cs",
+              "RelativeToolTip": "RuomRaCoffe.Shared\\Dtos\\ProductDto.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T15:04:40.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiResult.cs",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.Shared\\Dtos\\ApiResult.cs",
+              "RelativeDocumentMoniker": "RuomRaCoffe.Shared\\Dtos\\ApiResult.cs",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.Shared\\Dtos\\ApiResult.cs",
+              "RelativeToolTip": "RuomRaCoffe.Shared\\Dtos\\ApiResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T15:24:29.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "RuomRaCoffe.API\\Data\\DataContext.cs",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Data\\DataContext.cs",
+              "RelativeToolTip": "RuomRaCoffe.API\\Data\\DataContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T15:49:25.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Data\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "RuomRaCoffe.API\\Data\\Entities\\User.cs",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Data\\Entities\\User.cs",
+              "RelativeToolTip": "RuomRaCoffe.API\\Data\\Entities\\User.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwBwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T15:36:21.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\appsettings.json",
+              "RelativeDocumentMoniker": "RuomRaCoffe.API\\appsettings.json",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\appsettings.json",
+              "RelativeToolTip": "RuomRaCoffe.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-03T09:21:08.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Program.cs",
+              "RelativeDocumentMoniker": "RuomRaCoffe.API\\Program.cs",
+              "ToolTip": "C:\\RuomRa\\RuomRaCoffe\\RuomRaCoffe.API\\Program.cs",
+              "RelativeToolTip": "RuomRaCoffe.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T07:25:56.931Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

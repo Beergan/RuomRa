@@ -1,0 +1,14 @@
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\bin\Debug\net8.0\RuomRaCoffe.Shared.deps.json
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\bin\Debug\net8.0\RuomRaCoffe.Shared.dll
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\bin\Debug\net8.0\RuomRaCoffe.Shared.pdb
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\obj\Debug\net8.0\RuomRaCoffe.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\obj\Debug\net8.0\RuomRaCoffe.Shared.AssemblyInfoInputs.cache
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\obj\Debug\net8.0\RuomRaCoffe.Shared.AssemblyInfo.cs
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\obj\Debug\net8.0\RuomRaCoffe.Shared.csproj.CoreCompileInputs.cache
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\obj\Debug\net8.0\RuomRaCoffe.Shared.dll
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\obj\Debug\net8.0\refint\RuomRaCoffe.Shared.dll
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\obj\Debug\net8.0\RuomRaCoffe.Shared.pdb
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\obj\Debug\net8.0\ref\RuomRaCoffe.Shared.dll
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\bin\Debug\net8.0\RuomRaCoffe.Shared.runtimeconfig.json
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\obj\Debug\net8.0\RuomRaCoffe.Shared.csproj.AssemblyReference.cache
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe.Shared\obj\Debug\net8.0\RuomRaCoffe.Shared.genruntimeconfig.cache

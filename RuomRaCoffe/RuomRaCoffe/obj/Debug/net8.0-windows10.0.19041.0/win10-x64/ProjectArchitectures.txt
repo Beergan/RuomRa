@@ -1,0 +1,1 @@
+C:\RuomRa\RuomRaCoffe\RuomRaCoffe\RuomRaCoffe.csproj;x64
