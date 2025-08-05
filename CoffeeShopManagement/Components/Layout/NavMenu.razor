@@ -1,0 +1,48 @@
+@using MudBlazor
+@using Microsoft.AspNetCore.Components.Authorization
+
+<MudNavMenu>
+    <MudNavLink Href="/" Match="NavLinkMatch.All" Icon="Icons.Material.Filled.Dashboard">
+        Dashboard
+    </MudNavLink>
+    
+    <AuthorizeView>
+        <Authorized>
+            <MudNavGroup Text="Orders" Icon="Icons.Material.Filled.ShoppingCart" Expanded="true">
+                <MudNavLink Href="/orders" Icon="Icons.Material.Filled.List">All Orders</MudNavLink>
+                <MudNavLink Href="/orders/new" Icon="Icons.Material.Filled.Add">New Order</MudNavLink>
+                <MudNavLink Href="/orders/pending" Icon="Icons.Material.Filled.Pending">Pending Orders</MudNavLink>
+            </MudNavGroup>
+
+            <MudNavGroup Text="Products" Icon="Icons.Material.Filled.Inventory" Expanded="false">
+                <MudNavLink Href="/products" Icon="Icons.Material.Filled.List">All Products</MudNavLink>
+                <MudNavLink Href="/products/new" Icon="Icons.Material.Filled.Add">Add Product</MudNavLink>
+                <MudNavLink Href="/products/low-stock" Icon="Icons.Material.Filled.Warning">Low Stock</MudNavLink>
+            </MudNavGroup>
+
+            <MudNavGroup Text="Staff" Icon="Icons.Material.Filled.People" Expanded="false">
+                <MudNavLink Href="/users" Icon="Icons.Material.Filled.List">All Staff</MudNavLink>
+                <MudNavLink Href="/users/new" Icon="Icons.Material.Filled.PersonAdd">Add Staff</MudNavLink>
+                <MudNavLink Href="/attendance" Icon="Icons.Material.Filled.Schedule">Attendance</MudNavLink>
+                <MudNavLink Href="/shifts" Icon="Icons.Material.Filled.AccessTime">Work Shifts</MudNavLink>
+            </MudNavGroup>
+
+            <MudNavGroup Text="Reports" Icon="Icons.Material.Filled.Analytics" Expanded="false">
+                <MudNavLink Href="/reports/revenue" Icon="Icons.Material.Filled.TrendingUp">Revenue</MudNavLink>
+                <MudNavLink Href="/reports/daily" Icon="Icons.Material.Filled.Today">Daily Reports</MudNavLink>
+                <MudNavLink Href="/reports/products" Icon="Icons.Material.Filled.BarChart">Product Analytics</MudNavLink>
+                <MudNavLink Href="/reports/employees" Icon="Icons.Material.Filled.Person">Employee Performance</MudNavLink>
+            </MudNavGroup>
+
+            <MudNavLink Href="/settings" Icon="Icons.Material.Filled.Settings">
+                Settings
+            </MudNavLink>
+        </Authorized>
+        <NotAuthorized>
+            <MudNavLink Href="/Account/Login" Icon="Icons.Material.Filled.Login">
+                Login
+            </MudNavLink>
+        </NotAuthorized>
+    </AuthorizeView>
+</MudNavMenu>
+

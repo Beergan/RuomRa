@@ -1,0 +1,141 @@
+@page "/products"
+@using MudBlazor
+@using CoffeeShopManagement.Services
+@using CoffeeShopManagement.Models
+@inject IProductService ProductService
+@inject IDialogService DialogService
+@inject ISnackbar Snackbar
+
+<PageTitle>Products - Coffee Shop Management</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">Product Management</MudText>
+
+<MudGrid>
+    <MudItem xs="12">
+        <MudCard>
+            <MudCardHeader>
+                <CardHeaderContent>
+                    <MudText Typo="Typo.h6">All Products</MudText>
+                </CardHeaderContent>
+                <CardHeaderActions>
+                    <MudButton Variant="Variant.Filled" Color="Color.Primary" 
+                               StartIcon="Icons.Material.Filled.Add" OnClick="OpenAddProductDialog">
+                        Add Product
+                    </MudButton>
+                </CardHeaderActions>
+            </MudCardHeader>
+            <MudCardContent>
+                <MudTable Items="_products" Hover="true" Breakpoint="Breakpoint.Sm" Loading="_loading" LoadingProgressColor="Color.Info">
+                    <HeaderContent>
+                        <MudTh>Image</MudTh>
+                        <MudTh>Name</MudTh>
+                        <MudTh>Category</MudTh>
+                        <MudTh>Price</MudTh>
+                        <MudTh>Stock</MudTh>
+                        <MudTh>Status</MudTh>
+                        <MudTh>Actions</MudTh>
+                    </HeaderContent>
+                    <RowTemplate>
+                        <MudTd DataLabel="Image">
+                            @if (!string.IsNullOrEmpty(context.ImageUrl))
+                            {
+                                <MudAvatar Image="@context.ImageUrl" Size="Size.Medium" />
+                            }
+                            else
+                            {
+                                <MudAvatar Color="Color.Secondary" Size="Size.Medium">
+                                    @context.Name.FirstOrDefault()
+                                </MudAvatar>
+                            }
+                        </MudTd>
+                        <MudTd DataLabel="Name">
+                            <MudText Typo="Typo.body1">@context.Name</MudText>
+                            <MudText Typo="Typo.caption" Color="Color.Secondary">@context.Description</MudText>
+                        </MudTd>
+                        <MudTd DataLabel="Category">
+                            <MudChip T="string" Color="Color.Primary" Size="Size.Small">@context.Category</MudChip>
+                        </MudTd>
+                        <MudTd DataLabel="Price">@context.Price.ToString("C0")</MudTd>
+                        <MudTd DataLabel="Stock">
+                            <MudText Color="@(context.StockQuantity <= context.MinStockLevel ? Color.Error : Color.Default)">
+                                @context.StockQuantity
+                            </MudText>
+                        </MudTd>
+                        <MudTd DataLabel="Status">
+                            <MudChip T="string" Color="@(context.IsAvailable ? Color.Success : Color.Error)" Size="Size.Small">
+                                @(context.IsAvailable ? "Available" : "Unavailable")
+                            </MudChip>
+                        </MudTd>
+                        <MudTd DataLabel="Actions">
+                            <MudIconButton Icon="Icons.Material.Filled.Edit" Color="Color.Primary" Size="Size.Small" 
+                                           OnClick="() => OpenEditProductDialog(context)" />
+                            <MudIconButton Icon="Icons.Material.Filled.Delete" Color="Color.Error" Size="Size.Small" 
+                                           OnClick="() => DeleteProduct(context)" />
+                        </MudTd>
+                    </RowTemplate>
+                </MudTable>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+</MudGrid>
+
+@code {
+    private IEnumerable<Product> _products = new List<Product>();
+    private bool _loading = true;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadProducts();
+    }
+
+    private async Task LoadProducts()
+    {
+        _loading = true;
+        try
+        {
+            _products = await ProductService.GetAllProductsAsync();
+        }
+        catch (Exception ex)
+        {
+            Snackbar.Add($"Error loading products: {ex.Message}", Severity.Error);
+        }
+        finally
+        {
+            _loading = false;
+        }
+    }
+
+    private async Task OpenAddProductDialog()
+    {
+        // For now, just show a placeholder message
+        Snackbar.Add("Add Product dialog - Coming soon!", Severity.Info);
+    }
+
+    private async Task OpenEditProductDialog(Product product)
+    {
+        // For now, just show a placeholder message
+        Snackbar.Add($"Edit Product '{product.Name}' - Coming soon!", Severity.Info);
+    }
+
+    private async Task DeleteProduct(Product product)
+    {
+        bool? result = await DialogService.ShowMessageBox(
+            "Delete Product",
+            $"Are you sure you want to delete '{product.Name}'?",
+            yesText: "Delete", cancelText: "Cancel");
+
+        if (result == true)
+        {
+            try
+            {
+                await ProductService.DeleteProductAsync(product.Id);
+                await LoadProducts();
+                Snackbar.Add("Product deleted successfully!", Severity.Success);
+            }
+            catch (Exception ex)
+            {
+                Snackbar.Add($"Error deleting product: {ex.Message}", Severity.Error);
+            }
+        }
+    }
+}
